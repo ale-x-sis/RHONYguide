@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lato:wght@400;700;900&display=swap");
 
 :root {
-  --paper: #dedbd5;
+  --paper: #f7f3ea;
   --cream: #ffffff;
   --ink: #1e1d1b;
   --text: #181818;
@@ -2194,3 +2194,39 @@ main > .picker-section { padding: 1rem 0 1.125rem; }
 .site-footer .creator-credit,.site-footer .creator-copyright { font:400 .875rem/1.5 var(--sans); color:#626058; margin:0; }
 .site-footer .creator-credit a { color:inherit; text-decoration:underline dotted; text-underline-offset:.25em; }
 .site-footer .creator-copyright { font-size:.75rem; }
+
+/* Warm editorial paper and the shared portfolio masthead credit. */
+.rhony-folio {
+  width: min(1240px, calc(100% - 2rem));
+  margin: .65rem auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  color: var(--oxblood);
+  font: 400 .75rem/1.5 var(--sans);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.rhony-folio span:last-child { white-space: nowrap; }
+.site-header:has(.rhony-folio):not(:has(.hero)) .rhony-folio { margin-bottom: .65rem; }
+.how-section .guide-key > summary {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: .5rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: .25rem;
+}
+.how-section .guide-key > summary::after {
+  content: "↓";
+  position: static;
+  font: 400 .875rem/1 var(--sans);
+  color: var(--oxblood);
+}
+.how-section .guide-key[open] > summary::after { content: "↑"; }
+@media(max-width:640px) {
+  .rhony-folio { font-size: .625rem; letter-spacing: .065em; gap: .5rem; }
+}
