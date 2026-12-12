@@ -2136,3 +2136,20 @@ main > .section > h2, .guide-section .section-heading h2 { max-width: none; marg
 #picker .prescription:empty { display:none; }
 #picker .prescription .editorial-result { box-sizing:border-box; width:100%; max-width:none; margin:0 auto; }
 @media(max-width:640px) { #picker .picker-q { padding:1rem; } #picker .picker-question-title { font-size:1.375rem; } }
+
+/* About & FAQ: reuse the guide's existing editorial type and palette. */
+#about .about-content { max-width: 760px; margin: 0 auto; padding-inline: .5rem; }
+#about h2 { text-align: center; margin-inline: auto; }
+#about .section-intro { text-align: center; margin-bottom: 1.5rem; }
+#about .about-content > p:not(.section-intro) { line-height: 1.7; margin: 0 0 1rem; }
+#about .about-credit { color: #626058; font-size: .875rem; }
+#about a { color: var(--oxblood); text-underline-offset: .18em; }
+#about #faq-title { margin-top: 2.5rem; }
+#about .about-faq { margin-top: 1rem; }
+#about details { border-bottom: 1px solid var(--border); padding: .875rem 0; }
+#about summary { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; cursor: pointer; list-style: none; font: italic 1.25rem/1.4 var(--serif); }
+#about summary::-webkit-details-marker { display: none; }
+#about summary::after { content: "↓"; font: 400 .875rem/1 var(--sans); color: var(--oxblood); }
+#about details[open] summary::after { content: "↑"; }
+#about details p { margin: .75rem 0 .25rem; line-height: 1.65; }
+@media(max-width:640px) { #about .about-content { padding-inline: 0; } }
