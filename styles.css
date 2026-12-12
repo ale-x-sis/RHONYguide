@@ -2230,3 +2230,36 @@ main > .picker-section { padding: 1rem 0 1.125rem; }
 @media(max-width:640px) {
   .rhony-folio { font-size: .625rem; letter-spacing: .065em; gap: .5rem; }
 }
+
+/* Shared editorial masthead and inset navigation, inspired by the sister project. */
+.site-header { padding-top: 0; border-bottom: 0; }
+.rhony-folio { margin-top: 1.25rem; }
+.site-header .hero { padding: 1.25rem 0 1.5rem; }
+.topbar {
+  position: sticky;
+  top: 0;
+  left: auto;
+  width: min(1240px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 0;
+  border-top: 4px double var(--oxblood);
+  border-bottom: 1px solid var(--border);
+  gap: clamp(.125rem,1.1vw,1rem);
+}
+.topbar a {
+  padding: .75rem .75rem .65rem;
+  border-bottom: 2px solid transparent;
+  border-right: 0;
+  margin-bottom: -1px;
+}
+.topbar a:hover, .topbar a[aria-current] {
+  color: var(--oxblood);
+  border-bottom-color: var(--oxblood);
+}
+@media(max-width:640px) {
+  .site-header { padding-top: 0; }
+  .rhony-folio { margin-top: .875rem; }
+  .site-header .hero { padding: .85rem 0 1rem; }
+  .topbar { gap: 0 .15rem; }
+  .topbar a { padding: .5rem .45rem .4rem; }
+}
