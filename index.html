@@ -30,9 +30,6 @@
         <p>
           A spoiler-light viewing guide for choosing an episode by mood. By Alexsis.
         </p>
-        <div class="hero-actions">
-          <a class="button ghost" href="#guide">Jump to Episode Guide</a>
-        </div>
       </section>
     </header>
 
@@ -65,15 +62,19 @@
         </details>
       </section>
 
-      <section class="section picker-section" id="picker" aria-labelledby="picker-title">
-        <h2 id="picker-title">Pick My Episode</h2>
-<p class="picker-intro">Match your mood, or let Lex pick.</p>
-
-<button type="button" class="button primary picker-start" id="pickerStart">
-  Start Quiz
-</button>
-
-<form class="picker-form" id="pickerForm" aria-label="Pick my episode" hidden>
+      <section class="section guide-section" id="guide" aria-labelledby="guide-title">
+        <div class="picker-section" id="picker">
+          <div class="guide-entrypoints">
+            <div class="section-heading">
+              <h2 id="guide-title">Episode Guide</h2>
+              <p>Explore the series, season by season.</p>
+            </div>
+            <div class="picker-heading">
+              <h2 id="picker-title">Pick My Episode</h2>
+              <p class="picker-intro">Match your mood, or let Lex pick. <button type="button" class="picker-start-link" id="pickerStart">Start Quiz</button></p>
+            </div>
+          </div>
+          <form class="picker-form" id="pickerForm" aria-label="Pick my episode" hidden>
           <fieldset class="picker-q" data-step-name="mode" aria-labelledby="picker-question-mode">
             <legend class="picker-sr-only">How should we pick?</legend>
             <h3 class="picker-question-title" id="picker-question-mode" tabindex="-1">How should we pick?</h3>
@@ -144,17 +145,9 @@
         </form>
 
         <div id="prescription" class="prescription" aria-live="polite"></div>
-      </section>
 
-      <section class="section guide-section" id="guide" aria-labelledby="guide-title">
-        <div class="section-heading">
-          <div>
-            <h2 id="guide-title">Episode Guide</h2>
-            <p>Explore the series, season by season.</p>
-          </div>
-          <p id="resultCount" class="count-pill"></p>
         </div>
-
+        <p id="resultCount" class="count-pill"></p>
         <form class="filters" id="filters" aria-label="Episode filters">
           <label>
             Season
