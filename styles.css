@@ -2301,3 +2301,8 @@ main > .picker-section { padding: 1rem 0 1.125rem; }
   .topbar { gap: 0 4px; }
   .topbar a { padding: 12px 7px 10px; }
 }
+
+/* Tighten only the main guide's gap after the masthead navigation. */
+body:has(#guide) .topbar { margin-bottom: 12px; }
+main > #guide { padding-top: 1rem; }
+@media(max-width:640px) { main > #guide { padding-top: .875rem; } }
