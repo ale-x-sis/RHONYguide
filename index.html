@@ -16,64 +16,40 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="topbar" aria-label="Primary navigation">
-        <a href="#how">How to Use</a>
-        <a href="#picker">Pick My Episode</a>
-        <a href="#guide">Episode Guide</a>
-        <a href="#cast">Who's Who</a>
-        <a href="#trips">The Girls’ Trips</a>
-      </nav>
+      
+      <div class="rhony-folio"><span>Alexsis Bass | New York, NY</span><span>Est. 2026</span></div>
       
       <section class="hero" id="home">
         <h1>A Watch Guide to RHONY</h1>
         <p>
           A spoiler-light viewing guide for choosing an episode by mood. By Alexsis.
         </p>
-        <div class="hero-actions">
-          <a class="button primary" href="#picker">Pick My Episode</a>
-          <a class="button ghost" href="#guide">Full Episode Guide</a>
-        </div>
       </section>
     </header>
+    <nav class="topbar" aria-label="Primary navigation">
+        <a href="#how">How to Use</a>
+        <a href="#picker">Pick My Episode</a>
+        <a href="#guide">Episode Guide</a>
+        <a href="#cast">Who's Who</a>
+        <a href="#trips">The Girls’ Trips</a>
+        <a href="./about.html">About &amp; FAQ</a>
+      </nav>
 
     <main>
-      <section class="section how-section" id="how" aria-label="How to use this guide">
-        <details class="guide-key" id="guideLegend" open>
-          <summary>How to Use</summary>
-          <div class="guide-key-grid">
-            <section class="guide-key-section">
-              <h3>Storyline relevance</h3>
-              <div class="guide-key-items">
-                <span class="watch-badge badge-essential">Essential</span><span>Core to the story</span>
-                <span class="watch-badge badge-optional">Optional</span><span>Additional context</span>
-              </div>
-            </section>
-            <section class="guide-key-section">
-              <h3>Enjoyment</h3>
-              <div class="guide-key-items">
-                <span class="enjoyment-badge badge-good">Good</span><span>Solid viewing</span>
-                <span class="enjoyment-badge badge-great">Great</span><span>Standout episode</span>
-                <span class="enjoyment-badge badge-elite">Elite</span><span>Top-tier RHONY</span>
-              </div>
-            </section>
-            <section class="guide-key-section">
-              <h3>NYC texture</h3>
-              <div data-texture-example></div>
-              <p class="guide-texture-description">How distinctly New York an episode feels, independent of enjoyment.</p>
-            </section>
+
+      <section class="section guide-section" id="guide" aria-labelledby="guide-title">
+        <div class="picker-section" id="picker">
+          <div class="guide-entrypoints">
+            <div class="section-heading">
+              <h2 id="guide-title">Episode Guide</h2>
+              <p>Explore the series, season by season.</p>
+            </div>
+            <div class="picker-heading">
+              <h2 id="picker-title">Pick My Episode</h2>
+              <p class="picker-intro">Match your mood, or let Lex pick. <button type="button" class="picker-start-link" id="pickerStart">Start Quiz</button></p>
+            </div>
           </div>
-        </details>
-      </section>
-
-      <section class="section picker-section" id="picker" aria-labelledby="picker-title">
-        <h2 id="picker-title">Pick My Episode</h2>
-<p class="picker-intro">Match your mood, or let Lex pick.</p>
-
-<button type="button" class="button primary picker-start" id="pickerStart">
-  Start Quiz
-</button>
-
-<form class="picker-form" id="pickerForm" aria-label="Pick my episode" hidden>
+          <form class="picker-form" id="pickerForm" aria-label="Pick my episode" hidden>
           <fieldset class="picker-q" data-step-name="mode" aria-labelledby="picker-question-mode">
             <legend class="picker-sr-only">How should we pick?</legend>
             <h3 class="picker-question-title" id="picker-question-mode" tabindex="-1">How should we pick?</h3>
@@ -144,17 +120,36 @@
         </form>
 
         <div id="prescription" class="prescription" aria-live="polite"></div>
-      </section>
 
-      <section class="section guide-section" id="guide" aria-labelledby="guide-title">
-        <div class="section-heading">
-          <div>
-            <h2 id="guide-title">Episode Guide</h2>
-            <p>Explore the series, season by season.</p>
-          </div>
-          <p id="resultCount" class="count-pill"></p>
         </div>
-
+      <section class="section how-section" id="how" aria-label="How to use this guide">
+        <details class="guide-key" id="guideLegend">
+          <summary>How to Use</summary>
+          <div class="guide-key-grid">
+            <section class="guide-key-section">
+              <h3>Storyline relevance</h3>
+              <div class="guide-key-items">
+                <span class="watch-badge badge-essential">Essential</span><span>Core to the story</span>
+                <span class="watch-badge badge-optional">Optional</span><span>Additional context</span>
+              </div>
+            </section>
+            <section class="guide-key-section">
+              <h3>Enjoyment</h3>
+              <div class="guide-key-items">
+                <span class="enjoyment-badge badge-good">Good</span><span>Solid viewing</span>
+                <span class="enjoyment-badge badge-great">Great</span><span>Standout episode</span>
+                <span class="enjoyment-badge badge-elite">Elite</span><span>Top-tier RHONY</span>
+              </div>
+            </section>
+            <section class="guide-key-section">
+              <h3>NYC texture</h3>
+              <div data-texture-example></div>
+              <p class="guide-texture-description">How distinctly New York an episode feels, independent of enjoyment.</p>
+            </section>
+          </div>
+        </details>
+      </section>
+        <p id="resultCount" class="count-pill"></p>
         <form class="filters" id="filters" aria-label="Episode filters">
           <label>
             Season
@@ -209,7 +204,9 @@
     <a class="back-to-top" href="#home" aria-label="Back to top">↑ Top</a>
 
     <footer class="site-footer">
-      <p> Built by Lex, for Lex ✨ </p>
+      <span class="footer-edition">The New York Edition</span>
+      <p class="creator-credit">Designed &amp; built by <a href="https://alexsisbass.com" target="_blank" rel="noopener noreferrer">Alexsis Bass ↗</a></p>
+      <p class="creator-copyright">© 2026</p>
     </footer>
 
     <script src="data.js"></script>
