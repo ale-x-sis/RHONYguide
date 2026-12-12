@@ -2263,3 +2263,41 @@ main > .picker-section { padding: 1rem 0 1.125rem; }
   .topbar { gap: 0 .15rem; }
   .topbar a { padding: .5rem .45rem .4rem; }
 }
+
+/* Match the SATC masthead's measured editorial frame and spacing.
+   Retain RHONY's own Instrument Serif and Lato typefaces. */
+.rhony-folio, .site-header .hero, .topbar {
+  width: min(912px, calc(100% - 48px));
+}
+.rhony-folio {
+  margin-top: 30px;
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: 1.6px;
+  gap: 12px;
+}
+.site-header .hero { padding: 0; margin: 0 auto; }
+.site-header .hero h1 {
+  font-size: clamp(38px, 7.4vw, 76px);
+  line-height: 1.16;
+  margin: 24px 0 8px;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+.site-header .hero p {
+  max-width: none;
+  font-size: clamp(19px, 2.8vw, 26px);
+  line-height: 1.25;
+  margin: 0 auto 24px;
+  text-wrap: balance;
+}
+.topbar { gap: clamp(4px, 2.4vw, 32px); margin-bottom: 24px; }
+.topbar a { padding: 14px 10px 12px; }
+@media(max-width:680px) {
+  .rhony-folio, .site-header .hero, .topbar { width: calc(100% - 30px); }
+  .rhony-folio { margin-top: 20px; }
+  .site-header .hero h1 { font-size: clamp(38px,8.5vw,59px); margin-top: 20px; }
+  .site-header .hero p { font-size: clamp(19px,3.8vw,23px); }
+  .topbar { gap: 0 4px; }
+  .topbar a { padding: 12px 7px 10px; }
+}
