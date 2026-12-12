@@ -2153,3 +2153,17 @@ main > .section > h2, .guide-section .section-heading h2 { max-width: none; marg
 #about details[open] summary::after { content: "↑"; }
 #about details p { margin: .75rem 0 .25rem; line-height: 1.65; }
 @media(max-width:640px) { #about .about-content { padding-inline: 0; } }
+
+/* Compact entry point: avoid duplicate actions and leave more room for the guide. */
+.hero { padding: 1rem 0 1.125rem; }
+.hero h1 { margin-bottom: .55rem; }
+.hero p { margin-bottom: .8rem; }
+main > .how-section { padding: .75rem 0; }
+.how-section .guide-key-grid { margin: .8rem 0 .25rem; }
+main > .picker-section { padding: 1rem 0 1.125rem; }
+.picker-section > .picker-start { margin-top: .75rem; }
+@media(max-width:640px) {
+  .hero { padding: .875rem 0 1rem; }
+  main > .how-section { padding: .75rem 0; }
+  main > .picker-section { padding: .875rem 0 1rem; }
+}
