@@ -1853,6 +1853,9 @@ function init() {
   });
 
   document.querySelector("#filters").addEventListener("input", renderEpisodeGuide);
+  const openRatingKey = () => { if (location.hash === "#how") document.querySelector("#guideLegend").open = true; };
+  openRatingKey();
+  window.addEventListener("hashchange", openRatingKey);
   document.querySelector('a[href="#how"]')?.addEventListener("click", () => { document.querySelector("#guideLegend").open = true; });
   document.querySelector("#filters").addEventListener("change", renderEpisodeGuide);
   el.seasonContainer.addEventListener("click", handleGuideClick);
