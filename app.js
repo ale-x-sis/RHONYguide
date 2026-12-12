@@ -1855,6 +1855,14 @@ function init() {
   document.querySelector("#filters").addEventListener("input", renderEpisodeGuide);
   const openRatingKey = () => { if (location.hash === "#how") document.querySelector("#guideLegend").open = true; };
   openRatingKey();
+  const syncNav = () => {
+    const hash = location.hash;
+    const links = document.querySelectorAll(".topbar a[href^='#']");
+    const selected = Array.from(links).find(link => link.getAttribute("href") === hash) || document.querySelector('.topbar a[href="#guide"]');
+    links.forEach(link => { if (link === selected) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current"); });
+  };
+  syncNav();
+  window.addEventListener("hashchange", syncNav);
   window.addEventListener("hashchange", openRatingKey);
   document.querySelector('a[href="#how"]')?.addEventListener("click", () => { document.querySelector("#guideLegend").open = true; });
   document.querySelector("#filters").addEventListener("change", renderEpisodeGuide);
