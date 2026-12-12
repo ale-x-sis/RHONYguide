@@ -2184,3 +2184,13 @@ main > .picker-section { padding: 1rem 0 1.125rem; }
   .guide-entrypoints h2 { font-size: 1.35rem; margin-bottom: .4rem; }
   .guide-entrypoints :is(.picker-intro,.section-heading p) { font-size: .8rem; }
 }
+
+/* Rating key follows the paired guide/picker introduction. */
+#guide > .how-section { padding: .75rem 0; margin-top: 1rem; border-top: 1px solid var(--border); }
+#guide > .how-section .guide-key-grid { margin: .8rem 0 .25rem; }
+/* Shared creator credit, matching the SATC project's footer structure. */
+.site-footer { display:flex; flex-direction:column; align-items:center; gap:.55rem; text-align:center; padding:1.25rem 1rem; }
+.site-footer .footer-edition { font:400 .625rem/1.5 var(--sans); letter-spacing:.1em; text-transform:uppercase; color:var(--oxblood); }
+.site-footer .creator-credit,.site-footer .creator-copyright { font:400 .875rem/1.5 var(--sans); color:#626058; margin:0; }
+.site-footer .creator-credit a { color:inherit; text-decoration:underline dotted; text-underline-offset:.25em; }
+.site-footer .creator-copyright { font-size:.75rem; }
